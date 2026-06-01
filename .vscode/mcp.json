@@ -1,0 +1,14 @@
+{
+	"inputs": [],
+	"servers": {
+		"fcp": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"/home/ed/ws/dotnet/fsharp/fcp/fcp.fsproj"
+			]
+		}
+	}
+}
